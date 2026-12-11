@@ -1,6 +1,8 @@
 Welcome to the Connector Configurator. It is a tool to help me with my job, and it could be useful to others. 
 
 Here's a look ahead at the features I already know I want to add, in no particular order: 
+* Add depth to the catalog of backshells available
+* Add MIL-DTL-5015 connectors
 * Add JAE, DSUB (from MIL_DTL-24308) connectors.
 * Create hyperlinks to all accessories and tooling on the solution card and BOM
 * Improve the accuracy of the pricing
